@@ -124,4 +124,3 @@ total 8
 -rw-r--r-- 1 user group 1234 date somepackage.ipk
 -rw-r--r-- 1 user group 5678 date anotherpackage.ipk
 ```
-```

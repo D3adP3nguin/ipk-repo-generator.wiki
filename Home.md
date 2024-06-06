@@ -36,4 +36,4 @@ This wiki provides detailed documentation for the ipk-repo-generator scripts and
 
 ## Environment Variables and Secrets
 
-- [Environment Variables](https://github.com/D3adP3nguin/ipk-repo-generator/wiki/Environment-Variables-and-Secrets)
+- [Environment Variables](https://github.com/D3adP3nguin/ipk-repo-generator/wiki/02-%E2%80%90-Environment-Variables-and-Secrets)

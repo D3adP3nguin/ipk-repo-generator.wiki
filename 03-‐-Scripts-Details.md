@@ -1,4 +1,3 @@
-```markdown
 # GitHub Actions Scripts
 
 ## Scripts
@@ -58,4 +57,3 @@ This script uploads the generated files in the artifacts directory to the specif
 This script sets up the necessary directory structure for the specified device, firmware version, flavor, and category. It then copies the precompiled Usign binary and IPK files into the appropriate directories.
 
 **Usage:** `./scripts/repo_setup.sh <device> <fw> <flavor> <category>`
-```

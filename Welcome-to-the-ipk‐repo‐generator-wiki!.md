@@ -4,7 +4,7 @@ This repository contains scripts and configuration files for generating, compres
 devices. The repository also includes a GitHub Actions workflow to automate these tasks and upload the generated files to an S3 bucket.
 
 
-* `Directory Structure`
+## Directory Structure
 * `scripts/ : Contains all the shell scripts used in the GitHub Actions workflow.`
 * `devices/ : Directory structure for different devices, firmware versions, and categories.`
 * `output/ : Temporary directory created during the workflow to store generated files.`

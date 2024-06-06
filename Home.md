@@ -6,7 +6,7 @@ This wiki provides detailed documentation for the ipk-repo-generator scripts and
 
 ## Scripts Details
 
-- [compress_packages.sh](Script-Details/compress_packages.sh.md)
+- [compress_packages.sh]
 - [generate_manifest.sh](Script-Details/generate_manifest.sh.md)
 - [generate_matrix_paths.sh](Script-Details/generate_matrix_paths.sh.md)
 - [generate_packages.sh](Script-Details/generate_packages.sh.md)

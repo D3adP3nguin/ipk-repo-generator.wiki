@@ -3,7 +3,7 @@
 
 ## Scripts
 
-### [generate_matrix_paths.sh](https://github.com/D3adP3nguin/ipk-repo-generator/blob/main/scripts/generate_matrix_paths.sh)
+### [generate_matrix_paths.sh](https://github.com/D3adP3nguin/ipk-repo-generator/wiki/generate_matrix_paths.sh)
 
 **Description:**
 
@@ -11,7 +11,7 @@ This script generates a list of directory paths that match the pattern `devices/
 
 **Usage:** `./scripts/generate_matrix_paths.sh`
 
-### [generate_packages.sh](https://github.com/D3adP3nguin/ipk-repo-generator/blob/main/scripts/generate_packages.sh)
+### [generate_packages.sh](https://github.com/D3adP3nguin/ipk-repo-generator/wiki/generate_packages.sh)
 
 **Description:**
 
@@ -19,7 +19,7 @@ This script generates the Packages file by extracting control information from I
 
 **Usage:** `./scripts/generate_packages.sh <device> <fw> <flavor> <category>`
 
-### [compress_packages.sh](https://github.com/D3adP3nguin/ipk-repo-generator/blob/main/scripts/compress_packages.sh)
+### [compress_packages.sh](https://github.com/D3adP3nguin/ipk-repo-generator/wiki/compress_packages.sh)
 
 **Description:**
 
@@ -27,7 +27,7 @@ This script compresses the Packages file using gzip to create a `Packages.gz` fi
 
 **Usage:** `./scripts/compress_packages.sh <device> <fw> <flavor> <category>`
 
-### [generate_manifest.sh](https://github.com/D3adP3nguin/ipk-repo-generator/blob/main/scripts/generate_manifest.sh)
+### [generate_manifest.sh](https://github.com/D3adP3nguin/ipk-repo-generator/wiki/generate_manifest.sh)
 
 **Description:**
 
@@ -35,7 +35,7 @@ This script generates the `Packages.manifest` file by extracting and listing all
 
 **Usage:** `./scripts/generate_manifest.sh <device> <fw> <flavor> <category>`
 
-### [sign_packages.sh](https://github.com/D3adP3nguin/ipk-repo-generator/blob/main/scripts/sign_packages.sh)
+### [sign_packages.sh](https://github.com/D3adP3nguin/ipk-repo-generator/wiki/sign_packages.sh)
 
 **Description:**
 
@@ -43,7 +43,7 @@ This script signs the Packages file using the Usign utility. It creates a tempor
 
 **Usage:** `./scripts/sign_packages.sh <device> <fw> <flavor> <category>`
 
-### [upload_to_s3.sh](https://github.com/D3adP3nguin/ipk-repo-generator/blob/main/scripts/upload_to_s3.sh)
+### [upload_to_s3.sh](https://github.com/D3adP3nguin/ipk-repo-generator/wiki/upload_to_s3.sh)
 
 **Description:**
 
@@ -51,7 +51,7 @@ This script uploads the generated files in the artifacts directory to the specif
 
 **Usage:** `./scripts/upload_to_s3.sh`
 
-### [repo_setup.sh](https://github.com/D3adP3nguin/ipk-repo-generator/blob/main/scripts/repo_setup.sh)
+### [repo_setup.sh](https://github.com/D3adP3nguin/ipk-repo-generator/wiki/repo_setup.sh)
 
 **Description:**
 

@@ -114,4 +114,3 @@ strategy:
       - devices/Device2/fw1/privacyui/curated
       - devices/Device2/fw1/privacyui/supported
 ```
-```

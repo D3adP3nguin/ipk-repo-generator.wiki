@@ -175,4 +175,3 @@ Description: [Linksys Curated] Some package description
 Filename: somepackage.ipk
 ...
 ```
-```

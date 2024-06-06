@@ -182,4 +182,3 @@ Usign binary: ./output/usign
 Signing the Packages file...
 Packages.sig file generated at ./output/Device1/fw1/enterprise/curated/Packages.sig
 ```
-```

@@ -8,7 +8,7 @@ This wiki provides detailed documentation for the ipk-repo-generator scripts and
 
 - [compress_packages.sh](https://github.com/D3adP3nguin/ipk-repo-generator/wiki/compress_packages.sh)
 - [generate_manifest.sh](https://github.com/D3adP3nguin/ipk-repo-generator/wiki/generate_manifest.sh)
-- [generate_matrix_paths.sh](https://github.com/D3adP3nguin/ipk-repo-generator/wiki/generate_matrix_paths.sh)
+- [generate_matrix_paths.sh](https://github.com/D3adP3nguin/ipk-repo-generator/wiki/generate_matrix_path.sh)
 - [generate_packages.sh](https://github.com/D3adP3nguin/ipk-repo-generator/wiki/generate_packages.sh)
 - [repo_setup.sh](https://github.com/D3adP3nguin/ipk-repo-generator/wiki//repo_setup.sh)
 - [sign_packages.sh](https://github.com/D3adP3nguin/ipk-repo-generator/wiki/sign_packages.sh)

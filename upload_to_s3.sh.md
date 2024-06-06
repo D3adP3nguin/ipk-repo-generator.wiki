@@ -138,4 +138,3 @@ Uploading ./artifacts/somefile.zip to s3://your-s3-bucket-name/somefile.zip
 upload: ./artifacts/somefile.zip to s3://your-s3-bucket-name/somefile.zip
 All artifacts uploaded to S3 bucket your-s3-bucket-name successfully.
 ```
-```

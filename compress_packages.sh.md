@@ -138,5 +138,3 @@ Version: 1.0.0
 Description: [Linksys Curated] Some package description
 Filename: somepackage.ipk
 ...
-```
-```
